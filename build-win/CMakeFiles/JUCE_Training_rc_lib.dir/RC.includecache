@@ -1,0 +1,12 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/kaorukawai/JUCE_Dev/JUCE_Training/build-win/JUCE_Training_artefacts/JuceLibraryCode/JUCE_Training_resources.rc
+windows.h
+-
+

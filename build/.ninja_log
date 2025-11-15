@@ -1,0 +1,35 @@
+# ninja log v5
+37	12879	1763182369146288586	CMakeFiles/JUCE_Training.dir/home/kaorukawai/JUCE_Dev/JUCE/modules/juce_audio_basics/juce_audio_basics.cpp.o	5912d6b54bcb6475
+40	991	1763182728156285787	build.ninja	d69a1e9c38cae1c0
+3645	5009	1763182468706289488	JUCE_Training_artefacts/JUCE Training	8d8b948ec4184f7d
+38	12896	1763182369166288611	CMakeFiles/JUCE_Training.dir/home/kaorukawai/JUCE_Dev/JUCE/modules/juce_audio_devices/juce_audio_devices.cpp.o	df15e3542e46150c
+81	3645	1763182467356290408	CMakeFiles/JUCE_Training.dir/Source/MainContentComponent.cpp.o	480aeb2e611dcfeb
+36	41656	1763182397886290575	CMakeFiles/JUCE_Training.dir/home/kaorukawai/JUCE_Dev/JUCE/modules/juce_gui_basics/juce_gui_basics.cpp.o	1715745f62f46c53
+32	35	1763182356316293144	JUCE_Training_artefacts/JuceLibraryCode/JuceHeader.h	38b5f40306ccbc6a
+32	35	1763182356316293144	/home/kaorukawai/JUCE_Dev/JUCE_Training/build/JUCE_Training_artefacts/JuceLibraryCode/JuceHeader.h	38b5f40306ccbc6a
+36	63	1763182356346293105	CMakeFiles/JUCE_Training.dir/home/kaorukawai/JUCE_Dev/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o	351141be7b3b4329
+3	39	0	/home/kaorukawai/JUCE_Dev/JUCE_Training/build/CMakeFiles/cmake.verify_globs	35317747bf2f7131
+37	5992	1763182362236295548	CMakeFiles/JUCE_Training.dir/home/kaorukawai/JUCE_Dev/JUCE/modules/juce_data_structures/juce_data_structures.cpp.o	be86fe12e7845d24
+81	3608	1763182467316290436	CMakeFiles/JUCE_Training.dir/Source/Main.cpp.o	cbb1a17c05f628d6
+37	555	1763182356836292476	CMakeFiles/JUCE_Training.dir/home/kaorukawai/JUCE_Dev/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o	92c895c3615873a9
+37	10562	1763182366826286873	CMakeFiles/JUCE_Training.dir/home/kaorukawai/JUCE_Dev/JUCE/modules/juce_events/juce_events.cpp.o	629df8483d61f1f0
+36	29025	1763182385276289112	CMakeFiles/JUCE_Training.dir/home/kaorukawai/JUCE_Dev/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o	ff0e8be044e12026
+35	15998	1763182372266288976	CMakeFiles/JUCE_Training.dir/home/kaorukawai/JUCE_Dev/JUCE/modules/juce_core/juce_core.cpp.o	48906be2c6628396
+36	26457	1763182382716288216	CMakeFiles/JUCE_Training.dir/home/kaorukawai/JUCE_Dev/JUCE/modules/juce_graphics/juce_graphics.cpp.o	c77b2989bbdcf0b5
+39	860	1763182728156285787	build.ninja	d69a1e9c38cae1c0
+1	28	0	/home/kaorukawai/JUCE_Dev/JUCE_Training/build/CMakeFiles/cmake.verify_globs	35317747bf2f7131
+31	3604	1763182731766286090	CMakeFiles/JUCE_Training.dir/Source/Main.cpp.o	cbb1a17c05f628d6
+31	3671	1763182731826286081	CMakeFiles/JUCE_Training.dir/Source/MainContentComponent.cpp.o	480aeb2e611dcfeb
+3671	4942	1763182733096285896	JUCE_Training_artefacts/JUCE Training	8d8b948ec4184f7d
+2	29	0	/home/kaorukawai/JUCE_Dev/JUCE_Training/build/CMakeFiles/cmake.verify_globs	35317747bf2f7131
+2	30	0	/home/kaorukawai/JUCE_Dev/JUCE_Training/build/CMakeFiles/cmake.verify_globs	35317747bf2f7131
+33	3449	1763182766876284551	CMakeFiles/JUCE_Training.dir/Source/Main.cpp.o	cbb1a17c05f628d6
+33	3465	1763182766886284553	CMakeFiles/JUCE_Training.dir/Source/MainContentComponent.cpp.o	480aeb2e611dcfeb
+3465	4716	1763182768126284818	JUCE_Training_artefacts/JUCE Training	8d8b948ec4184f7d
+2	34	0	/home/kaorukawai/JUCE_Dev/JUCE_Training/build/CMakeFiles/cmake.verify_globs	35317747bf2f7131
+2	31	0	/home/kaorukawai/JUCE_Dev/JUCE_Training/build/CMakeFiles/cmake.verify_globs	35317747bf2f7131
+2	33	0	/home/kaorukawai/JUCE_Dev/JUCE_Training/build/CMakeFiles/cmake.verify_globs	35317747bf2f7131
+3	53	0	/home/kaorukawai/JUCE_Dev/JUCE_Training/build/CMakeFiles/cmake.verify_globs	35317747bf2f7131
+57	3526	1763182858516019505	CMakeFiles/JUCE_Training.dir/Source/Main.cpp.o	cbb1a17c05f628d6
+57	3578	1763182858566016601	CMakeFiles/JUCE_Training.dir/Source/MainContentComponent.cpp.o	480aeb2e611dcfeb
+3579	4839	1763182859815944080	JUCE_Training_artefacts/JUCE Training	8d8b948ec4184f7d

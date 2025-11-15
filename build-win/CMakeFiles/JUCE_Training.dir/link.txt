@@ -1,0 +1,3 @@
+/usr/bin/cmake -E rm -f CMakeFiles/JUCE_Training.dir/objects.a
+/usr/bin/ar qc CMakeFiles/JUCE_Training.dir/objects.a @CMakeFiles/JUCE_Training.dir/objects1.rsp
+/usr/bin/x86_64-w64-mingw32-g++ -mwindows -Wl,--whole-archive CMakeFiles/JUCE_Training.dir/objects.a -Wl,--no-whole-archive -o "JUCE_Training_artefacts/JUCE Training.exe" -Wl,--out-implib,"JUCE_Training_artefacts/libJUCE Training.dll.a" -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/JUCE_Training.dir/linkLibs.rsp

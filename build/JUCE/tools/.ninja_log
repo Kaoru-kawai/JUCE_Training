@@ -1,0 +1,15 @@
+# ninja log v5
+30	22545	1762051087948625740	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o	93726d0b0cbfb1c9
+31	9677	1762051075113635870	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_core/juce_core.cpp.o	8e5adc1dea6cfa46
+35505	37286	1762051102724179885	extras/Build/juceaide/juceaide_artefacts/Custom/juceaide	50b24f38fcd17fb4
+29	5398	1762051070842175105	extras/Build/juceaide/CMakeFiles/juceaide.dir/Main.cpp.o	a71ccda7855be82e
+33	128	1762051065559435817	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_data_structures/juce_data_structures.cpp.o	bab0b885e27a597f
+31	3100	1762051068529435817	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_events/juce_events.cpp.o	1c86467235a0fe4b
+31	-5300	1762051060147757083	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o	4d1d381a5973926
+29	5402	1762051070842175105	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/juce_build_tools/juce_build_tools.cpp.o	7de9992782f9c9b8
+32	48	1762051065499889800	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o	e61d1d8125065f28
+29	35504	1762051100898179885	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_gui_basics/juce_gui_basics.cpp.o	cffe5eaec5d87c53
+3	29	0	/home/kaorukawai/JUCE_Dev/JUCE_Training/build/JUCE/tools/CMakeFiles/cmake.verify_globs	2b32654601962f7e
+30	24933	1762051084288995726	extras/Build/juceaide/CMakeFiles/juceaide.dir/__/__/__/modules/juce_graphics/juce_graphics.cpp.o	621131817d249312
+30	6527	1763182728076285783	build.ninja	7f1677f8206997ec
+2	30	0	/home/kaorukawai/JUCE_Dev/JUCE_Training/build/JUCE/tools/CMakeFiles/cmake.verify_globs	2b32654601962f7e

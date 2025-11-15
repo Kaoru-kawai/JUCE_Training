@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+9ee628b3101cccc10fbb27479ad77c32 JUCE_Training_artefacts/JuceLibraryCode/JUCE_Training_resources.rc
+fdd511c761f5d1a9ccf229dd43849085 JUCE_Training_artefacts/JuceLibraryCode/JuceHeader.h
